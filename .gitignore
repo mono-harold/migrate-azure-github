@@ -1,0 +1,12 @@
+.env
+__pycache__/
+migration/__pycache__/
+migration/state/
+migration/mirrors/
+migration/report_*.md
+bin/
+lib/
+lib64
+venv/
+include/
+pyvenv.cfg
